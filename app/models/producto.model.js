@@ -9,13 +9,13 @@ const productos = sequelize.define("productos", {
         type: Sequelize.INTEGER
     }, 
     Cantidad_de_slock: {
-        type: Sequelize.STRING
+        type: Sequelize.INTEGER
     },
     Codigo_de_barras: {
         type: Sequelize.INTEGER
     },
     Tipo_de_producto: {
-        type: Sequelize.INTEGER
+        type: Sequelize.STRING
     },
     ingreso: {
         type: Sequelize.DATE    

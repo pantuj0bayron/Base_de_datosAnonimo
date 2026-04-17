@@ -20,6 +20,7 @@ app.get("/", (req, res) => {
 });
 
 require("./app/routes/clientes.routes")(app);
+require("./app/routes/productos.routes")(app);
 const PORT = process.env.PORT || 8081;
 app.listen(PORT, () => {
     console.log(`el setvidor esta corriendo en el puerto${PORT}.`);

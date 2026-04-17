@@ -22,4 +22,6 @@ const sequelize = new Sequelize(dbConfig.DB, dbConfig.USER, dbConfig.PASSWORD, {
 const db = {};
 db.Sequelize = sequelize;
 db.clientes = require('./cliente.model.js')(sequelize, Sequelize);
+db.productos = require('./producto.model.js')(sequelize, Sequelize);
 module.exports = db;
+
